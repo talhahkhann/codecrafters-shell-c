@@ -24,7 +24,7 @@ int main(void) {
         else if (
             strncmp(command, "type ", 5) == 0 &&
             (strcmp(command + 5, "echo") == 0 ||
-             strcmp(command + 5, "exit") == 0)
+             strcmp(command + 5, "exit") == 0 || strcmp(command + 5, "type") == 0)
         ) {
             printf("%s is a shell builtin\n", command + 5);
         }
