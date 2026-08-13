@@ -18,14 +18,12 @@ int main(void) {
         if (strcmp(command, "exit") == 0) {
             return 0;
         }
-
-        if (strncmp(command, "echo ", 5) == 0) {
+        else if (strncmp(command, "echo ", 5) == 0) {
             printf("%s\n", command + 5);
         }
-    if (strcmp(command, "echo", 5) != 0 && strcmp(command, "exit", 5) != 0) {
-
-    printf("command not found: %s\n", command);
-}
+        else {
+            printf("command not found: %s\n", command);
+        }
     }
 
     return 0;
