@@ -21,6 +21,13 @@ int main(void) {
         else if (strncmp(command, "echo ", 5) == 0) {
             printf("%s\n", command + 5);
         }
+        else if (
+            strncmp(command, "type ", 5) == 0 &&
+            (strcmp(command + 5, "echo") == 0 ||
+             strcmp(command + 5, "exit") == 0)
+        ) {
+            printf("%s is a shell builtin\n", command + 5);
+        }
         else {
             printf("%s: command not found\n", command);
         }
