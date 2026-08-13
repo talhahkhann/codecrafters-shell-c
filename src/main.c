@@ -22,12 +22,10 @@ int main(void) {
         if (strncmp(command, "echo ", 5) == 0) {
             printf("%s\n", command + 5);
         }
-    if (strcmp(command, "echo") != 0 &&
-    strcmp(command, "exit") != 0) {
+    if (strcmp(command, "echo", 5) != 0 && strcmp(command, "exit", 5) != 0) {
 
     printf("command not found: %s\n", command);
 }
-
     }
 
     return 0;
