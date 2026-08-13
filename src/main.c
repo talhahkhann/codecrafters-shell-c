@@ -5,7 +5,7 @@ int main(void) {
     setbuf(stdout, NULL);
 
     while (1) {
-        printf("$");
+        printf("$ ");
 
         char command[1024];
 
