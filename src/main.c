@@ -22,7 +22,7 @@ int main(void) {
             printf("%s\n", command + 5);
         }
         else {
-            printf("command not found: %s\n", command);
+            printf("%s: command not found\n", command);
         }
     }
 
